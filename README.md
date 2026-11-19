@@ -2,19 +2,19 @@
 
 > *"A person grows up when he has to take responsibility for something other than himself."* — Itachi Uchiha
 
-Full-Stack Developer & Systems Engineering Student · Colombia 🇨🇴
+Backend Developer (Go & Python) · Systems Engineering Student · Colombia 🇨🇴
 
 ---
 
 ## About
 
-I build scalable web systems and distributed architectures. Currently finishing my Systems Engineering degree at Universidad de Pamplona, exploring the intersection of backend engineering, fintech, and distributed systems.
+I build scalable backend systems and financial software. I'm finishing my Systems Engineering degree at Universidad de Pamplona and working at the intersection of backend engineering, fintech, and distributed systems. My flagship project, [Finexia](https://finexia.me), is in production.
 
 When I'm not coding, I'm probably watching anime, cooking, or thinking about how tech shapes global economies.
 
 - 🎓 Systems Engineering, Universidad de Pamplona (final semesters)
-- 🌱 Currently deepening: Go concurrency, Rust, cloud-native architectures
-- 💼 Open to remote internships and collaborations
+- 🌱 Currently deepening: Go concurrency, cloud-native architectures, PostgreSQL
+- 💼 Open to full-time remote developer roles
 - 🍥 Anime fan — *Naruto* shaped how I think about hard work and growth
 
 ---
@@ -22,13 +22,13 @@ When I'm not coding, I'm probably watching anime, cooking, or thinking about how
 ## Stack
 
 **Languages**
-`TypeScript` `JavaScript` `Go` `Rust` `Python` `SQL`
+`Go` `Python` `TypeScript` `JavaScript` `SQL`
 
 **Frontend**
-`Next.js` `Astro` `React` `Tailwind CSS`
+`SvelteKit` `Next.js` `Astro` `React` `Tailwind CSS`
 
 **Backend**
-`Node.js` `NestJS` `Express` `Fiber` `FastAPI` `Actix Web`
+`Fiber` `FastAPI` `Node.js` `NestJS` `Express`
 
 **Data & Infra**
 `PostgreSQL` `Redis` `Docker` `gRPC` `REST`
@@ -37,12 +37,12 @@ When I'm not coding, I'm probably watching anime, cooking, or thinking about how
 
 ## Projects
 
-| Project               | Description                                                     | Stack                                                  |
-|-----------------------|-----------------------------------------------------------------|--------------------------------------------------------|
-| E-commerce Platform   | Full backend with JWT auth, Redis caching, Docker orchestration | TypeScript - Astro - Golang/Fiber · PostgreSQL · Redis |
-| Microservices Finance | Distributed system with gRPC communication                      | TypeScript · Nestjs · Docker                           |
-| FinWiseAI             | Finance App with AI implementation                              | TypeScript - React Native/Expo - Python · FastAPI      |
-| Fintech Blog          | Personal blog on tech and finance                               | Astro                                                  |
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [Finexia](https://finexia.me) | Portfolio valuation app for Latin American retail investors, live in production | Go · Fiber · SvelteKit · PostgreSQL |
+| [gofinance](https://github.com/yeferson59/gofinance) | Type-safe Go library for financial calculations: interest, annuities and multi-currency money handling | Go |
+| [goratelimit](https://github.com/yeferson59/goratelimit) | Custom rate limiter for the Fiber framework | Go · Fiber |
+| Paz y Salvo (School-PS) | Full-stack school clearance system, built as a team | FastAPI · React · PostgreSQL |
 
 *Browse all 50+ repositories below ↓*
 
