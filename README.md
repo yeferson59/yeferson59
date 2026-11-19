@@ -57,4 +57,4 @@ When I'm not coding, I'm probably watching anime, cooking, or thinking about how
 
 ## Connect
 
-[Portfolio](https://portfolio-liard-five-iimg7cr5ui.vercel.app) · [LinkedIn](https://linkedin.com/in/yeferson-toloza-42a6a7279) · [Blog](https://tecnofinanzas.netlify.app) · [Email](mailto:yefersontoloza59@gmail.com) · [X](https://x.com/yefersont59)
+[Portfolio](https://portfolio-liard-five-iimg7cr5ui.vercel.app) · [LinkedIn](https://linkedin.com/in/yeferson-toloza-engineer) · [Blog](https://tecnofinanzas.netlify.app) · [Email](mailto:yefersontoloza59@gmail.com) · [X](https://x.com/yefersont59)
